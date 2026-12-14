@@ -1,0 +1,11 @@
+# Install matching torch and torchvision for your CPU/CUDA environment first.
+numpy
+pandas
+matplotlib
+scikit-learn
+yfinance
+tqdm
+pytorch-msssim
+torch-geometric
+datasets
+jupyterlab
